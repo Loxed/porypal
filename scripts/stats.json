@@ -1123,6 +1123,34 @@
     "2026-12-13": {
       "count": 6,
       "uniques": 6
+    },
+    "2026-12-14": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-15": {
+      "count": 10,
+      "uniques": 9
+    },
+    "2026-12-16": {
+      "count": 21,
+      "uniques": 13
+    },
+    "2026-12-17": {
+      "count": 9,
+      "uniques": 7
+    },
+    "2026-12-18": {
+      "count": 3,
+      "uniques": 3
+    },
+    "2026-12-19": {
+      "count": 11,
+      "uniques": 6
+    },
+    "2026-12-20": {
+      "count": 9,
+      "uniques": 7
     }
   },
   "views": {
@@ -2249,14 +2277,42 @@
     "2026-12-13": {
       "count": 5,
       "uniques": 3
+    },
+    "2026-12-14": {
+      "count": 4,
+      "uniques": 3
+    },
+    "2026-12-15": {
+      "count": 7,
+      "uniques": 6
+    },
+    "2026-12-16": {
+      "count": 10,
+      "uniques": 8
+    },
+    "2026-12-17": {
+      "count": 3,
+      "uniques": 2
+    },
+    "2026-12-18": {
+      "count": 6,
+      "uniques": 4
+    },
+    "2026-12-19": {
+      "count": 5,
+      "uniques": 3
+    },
+    "2026-12-20": {
+      "count": 7,
+      "uniques": 4
     }
   },
   "releases": {
-    "porypal-linux.zip": 59,
+    "porypal-linux.zip": 61,
     "porypal-macos.zip": 34,
-    "porypal-windows.zip": 257,
+    "porypal-windows.zip": 261,
     "porypal_1.zip": 10,
     "Porypal.2.0-Windows.zip": 295
   },
-  "last_updated": "2026-12-15T06:07:47.127539"
+  "last_updated": "2026-12-21T18:37:09.636810"
 }
